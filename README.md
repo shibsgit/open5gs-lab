@@ -1,3 +1,4 @@
+#Branch
 # 5G Core Network Lab using Open5GS
 
 This project demonstrates how to deploy a 5G core network using Open5GS and simulate user equipment using UERANSIM. It helps understand real-world mobile network architecture.
